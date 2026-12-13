@@ -72,3 +72,12 @@ Pruebas de dominio, casos límite e interfaz FR/EN/ES. CI prueba Python 3.11/3.1
 ## Sources / Fuentes
 
 - https://docs.github.com/en/rest/releases/assets#get-a-release-asset
+
+
+## Mise à jour / Update / Actualización
+
+Le champ optionnel max_gap_seconds signale les intervalles insuffisamment observés. Les deltas observés restent disponibles.
+
+Flag long sampling gaps in download counter episodes. Set optional max_gap_seconds to make completeness conditional on sampling frequency.
+
+Marcar intervalos de muestreo largos. El campo opcional max_gap_seconds condiciona la completitud a la frecuencia de muestreo.
